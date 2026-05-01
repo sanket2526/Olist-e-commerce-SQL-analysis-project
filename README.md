@@ -3,6 +3,9 @@
 ## Project Overview
 This project performs a comprehensive analysis of the **Olist E-Commerce dataset**, focusing on identifying growth drivers, operational bottlenecks, and customer behavior. As a Business Analyst, I have transformed raw transactional data into high-level business metrics to drive data-informed decision-making.
 
+## Dataset 
+Due to file size limitations, the raw data is not hosted in this repository. You can download the full Brazilian E-Commerce Public Dataset by Olist directly from https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
+
 ## Data Architecture
 The project utilizes a **Star Schema** design to optimize for analytical queries. I developed several dimension and fact tables to normalize the data and ensure high performance:
 
