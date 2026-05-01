@@ -1,0 +1,5 @@
+ALTER TABLE fact_orders
+ADD COLUMN delivery_time INT;
+
+UPDATE fact_orders
+SET delivery_time = DATEDIFF(order_delivered_customer_date, order_purchase_timestamp);
